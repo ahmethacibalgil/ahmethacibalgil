@@ -12,8 +12,8 @@ Software developer focused on backend systems, networking, automation, and data-
 ## Stack
 
 - **Languages:** Python · TypeScript · Go
-- **Frameworks & Runtimes:** Node.js · React · React Native · Vite · Tailwind CSS · Capacitor · SQLite
-- **Tooling:** Git · Docker · Linux · Ollama · MCP Servers · FFmpeg
+- **Frameworks & Runtimes:** Node.js · React · React Native · Vite · Tailwind CSS · SQLite
+- **Tooling:** Git · Docker · Linux · Ollama 
 
 ## Connect
 

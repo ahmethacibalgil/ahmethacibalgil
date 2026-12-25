@@ -9,9 +9,11 @@ Software developer focused on backend systems, networking, automation, and data-
 - Data processing, web automation, and developer tooling
 - Exploring systems programming and emerging languages
 
-## Languages & Tools
+## Stack
 
-Python · TypeScript · Go · Blood · Git · Linux
+- **Languages:** Python · TypeScript · Go
+- **Frameworks & Runtimes:** Node.js · React · React Native · Vite · Tailwind CSS · Capacitor · SQLite
+- **Tooling:** Git · Docker · Linux · Ollama · MCP Servers · FFmpeg
 
 ## Connect
 

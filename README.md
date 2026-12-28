@@ -1,21 +1,40 @@
 # Ahmet Faruk Hacıbalgil
 
-Software developer focused on backend systems, networking, automation, and data-driven engineering.
+Software engineer in Antalya, Türkiye. I work on networking, security and
+developer tools, mostly on the layer other software is built on.
 
-## Areas of Interest
+## How I work
 
-- HTTP, TLS, and low-level networking protocols
-- Backend engineering and API design
-- Data processing, web automation, and developer tooling
-- Exploring systems programming and emerging languages
+- **Keep the core pure.** Logic stays separate from the network, the disk and
+  native code, so it can be tested without them.
+- **Fail closed.** If a check can't run, the answer is "no" or "not checked",
+  never "fine".
+- **Measure, then claim.** My screenshot tool looked good at hiding secrets
+  until I measured it: it missed more than a third. I rewrote the rules and
+  published [the results, including what it still misses](https://github.com/ahmethacibalgil/spattershot/blob/main/docs/accuracy.md).
 
-## Stack
+## Packages and tools
 
-- **Languages:** Python · TypeScript · Go
-- **Frameworks & Runtimes:** Node.js · React · React Native · Vite · Tailwind CSS · SQLite
-- **Tooling:** Git · Docker · Linux · Ollama 
+- **[blood-edict](https://github.com/ahmethacibalgil/blood-edict)**:
+  authorization engine. Denies by default, and tests can check a policy against
+  every request in a finite model.
+- **[blood-tls-client](https://github.com/ahmethacibalgil/blood-tls-client)**:
+  HTTP client with browser TLS, HTTP/2 and HTTP/3 fingerprints. Pure core, thin
+  native layer.
+- **[harun](https://github.com/ahmethacibalgil/harun)**: replays a browser's
+  "Copy as cURL" from the terminal with a matching fingerprint. Built on
+  blood-tls-client.
+- **[SpatterShot](https://github.com/ahmethacibalgil/spattershot)**: screenshot
+  editor for macOS, Windows and Linux that finds and hides secrets on your device.
 
-## Connect
+## Why Blood
 
-- LinkedIn: [linkedin.com/in/ahmethacibalgil](https://www.linkedin.com/in/ahmethacibalgil/)
-- GitHub: [github.com/ahmethacibalgil](https://github.com/ahmethacibalgil)
+These four are written mainly in [Blood](https://github.com/anomalyco/blood), a
+young language that has not reached 1.0. I like working at this stage: basic
+packages are still missing, and real programs show where the language needs work.
+
+## Also
+
+Python · TypeScript · Go · Node.js · React · SQLite · Docker · Linux
+
+[LinkedIn](https://www.linkedin.com/in/ahmethacibalgil/)

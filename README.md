@@ -8,13 +8,13 @@ CRM for a company, sometimes a base library for a young programming language.
 
 Live, with private source code.
 
-- **[Akış](https://akisapp.cloud)**: B2B SaaS for social media agencies, co-built.
+- **[Akış](https://akisapp.cloud)**: B2B SaaS for social media agencies.
   Takes a video from the shoot to client approval and scheduled Instagram
   publishing. If a publish request times out, it checks whether the post already
   went live before it tries again. It also works out when terrain or buildings will
   block the sun at a shoot, and shows the sun's path over the phone camera.
   *Next.js, TypeScript, Prisma, SQLite, Swift, Python/OpenCV*
-- **[ET Inside](https://etinside.net)**: B2B SaaS for small businesses, co-built.
+- **[ET Inside](https://etinside.net)**: B2B SaaS for small businesses.
   Appointments, payments, stock, customers and staff in one place. Each tenant is
   isolated in the database with PostgreSQL row-level security, and double bookings
   are blocked by database constraints, tested with 20 requests at the same moment.
